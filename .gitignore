@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups
+*.backup.*
+
+# Private/sensitive files
+.env
+.envrc.local
+secrets/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

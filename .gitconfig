@@ -1,0 +1,33 @@
+# Georges Younes - Git Configuration
+
+[user]
+	name = Georges Younes
+	email = georges.r.younes@gmail.com
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = true
+
+[core]
+	editor = code --wait
+
+[diff]
+	algorithm = histogram
+
+[merge]
+	conflictstyle = zdiff3
+
+[fetch]
+	prune = true
+
+[credential]
+	helper = cache --timeout=28800
+
+[color]
+	ui = auto
+
+[status]
+	branch = true
+	showStash = true

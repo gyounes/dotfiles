@@ -1,0 +1,28 @@
+# Example .envrc template
+# Copy this to your project directory and customize
+
+# Environment
+export ENV="development"
+
+# Database
+export DATABASE_URL="postgres://localhost:5432/mydb"
+export DATABASE_MAX_CONNECTIONS="10"
+
+# Redis
+export REDIS_URL="redis://localhost:6379"
+
+# API Keys (NEVER commit actual keys!)
+export API_KEY="your-api-key-here"
+export SECRET_KEY="your-secret-key-here"
+
+# Application settings
+export DEBUG="true"
+export LOG_LEVEL="debug"
+export PORT="8000"
+
+# AWS (example)
+# export AWS_PROFILE="dev"
+# export AWS_REGION="us-east-1"
+
+# Custom project variables
+export PROJECT_NAME="my-project"
